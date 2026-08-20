@@ -1,0 +1,3 @@
+class DevJobsAvatar extends HTMLElement{
+    
+}
