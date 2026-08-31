@@ -1,4 +1,5 @@
 const container = document.querySelector('.jobs-listings')
+
 fetch("./data.json") /*es asincrono */
     .then((response) =>{
         return response.json()
@@ -12,9 +13,10 @@ fetch("./data.json") /*es asincrono */
             article.dataset.technology = job.data.technology
 
             article.innerHTML = `<div>
-                <h3>${job.titulo}</h3>
-                <small>${job.empresa} | ${job.ubicacion}</small>
-                <p>${job.descripcion}</p>
+                <h3 class="job-title">${job.titulo}</h3>
+                <small class="job-company">${job.empresa}</small>
+                <p class="job-location">${job.ubicacion}</p>
+                <p class="job-description">${job.descripcion}</p>
             </div>
             <button class="button-apply-job">Aplicar</button>`
 
